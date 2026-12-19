@@ -1,0 +1,4 @@
+[tool.ruff.lint]
+# FastAPI intentionally uses function calls like Depends(), Query(), and File()
+# in endpoint parameter defaults.
+ignore = ["B008"]

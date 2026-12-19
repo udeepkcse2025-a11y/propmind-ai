@@ -1,0 +1,52 @@
+# Environment files (keep .env.example templates tracked)
+.env
+.env.*
+!.env.example
+
+# Private uploaded files
+private_storage/
+backend/private_storage/
+
+# Node / Frontend
+node_modules/
+dist/
+frontend/node_modules/
+frontend/dist/
+
+# Python / Backend
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+backend/.venv/
+backend/venv/
+
+# Caches & tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Frontend dependencies and builds
+node_modules/
+dist/
+build/
+coverage/
+
+# Local databases and temporary files
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
